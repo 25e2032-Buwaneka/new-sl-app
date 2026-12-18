@@ -1,11 +1,16 @@
-<div align="center">
+# SL in Japan
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A helper app for new Sri Lankan international students in Osaka.
 
-  <h1>Built with AI Studio</h2>
+- Home: Sri Lankan restaurants and grocery/halal stores in Osaka, search, and "near me" buttons that open Google Maps with your location
+- Next step: after language school, choose Senmon (専門学校) or Daigaku (大学) and see a starting list of schools in Osaka
+- Essentials: a checklist of first things to do in Japan (saved in your browser)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+Hours, menus and courses change, so every card links to Google Maps or Google. The school lists are a starting point, not a ranking.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Run
+```
+npm install
+npm run dev
+npm run build
+```
