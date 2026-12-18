@@ -36,7 +36,10 @@ export default function App() {
   const [q, setQ] = useState("");
   const [path, setPath] = useState(null);
   const [done, setDone] = useState(() => {
-    try { return JSON.parse(localStorage.getItem("sl-essentials") || "[]"); } catch { return []; }
+    try {
+      const saved = JSON.parse(localStorage.getItem("sl-essentials") || "[]");
+      return Array.isArray(saved) ? saved : [];
+    } catch { return []; }
   });
   useEffect(() => {
     try { localStorage.setItem("sl-essentials", JSON.stringify(done)); } catch { /* ok */ }

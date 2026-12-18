@@ -7,6 +7,7 @@
     "dev": "vite --host 0.0.0.0 --port 3000",
     "prebuild": "node -e \"const fs=require('fs');const need=['index.html','package.json','vite.config.js','wrangler.jsonc','src/App.jsx','src/data.js','src/main.jsx','src/styles.css'];const miss=need.filter(f=>!fs.existsSync(f));if(miss.length){console.error('MISSING FILES: '+miss.join(', ')+'. Upload the whole project (src folder included) to the top level of the repo.');process.exit(1)}\"",
     "build": "vite build",
+    "lint": "node -e \"import('fs').then(async fs=>{const {transformSync}=await import('esbuild');for(const f of ['src/data.js','src/App.jsx','src/main.jsx','vite.config.js']){transformSync(fs.readFileSync(f,'utf8'),{loader:f.endsWith('x')?'jsx':'js'})}})\"",
     "preview": "vite preview"
   },
   "dependencies": {
